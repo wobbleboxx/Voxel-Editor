@@ -1,0 +1,6 @@
+{
+  "name": "WebGL Voxel Editor",
+  "description": "A performance-oriented WebGL Voxel Editor built with React and three.js. Create, edit, and manage 3D voxel art with tools like add, remove, color, fill, extrude, and grow. Features a customizable color palette and scene optimization.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
